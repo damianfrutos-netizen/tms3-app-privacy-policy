@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — LogeX TMS</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8f9fa;
+      color: #212529;
+      line-height: 1.7;
+    }
+    header {
+      background: #1a2742;
+      color: #fff;
+      padding: 40px 24px 32px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 6px; }
+    header p  { font-size: 0.95rem; opacity: 0.75; }
+    main {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+    section { background: #fff; border-radius: 10px; padding: 28px 32px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.07); }
+    h2 { font-size: 1.1rem; font-weight: 700; color: #1a2742; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    h2 .icon { font-size: 1.3rem; }
+    p  { color: #444; margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; color: #444; }
+    ul li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #e8f0fe;
+      color: #1a2742;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 1px 7px;
+      margin-right: 4px;
+    }
+    footer { text-align: center; font-size: 0.82rem; color: #888; padding-bottom: 32px; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Política de Privacidad</h1>
+  <p>LogeX TMS &mdash; Aplicación de gestión de transporte y entregas</p>
+</header>
+
+<main>
+
+  <section>
+    <h2><span class="icon">📋</span> Información general</h2>
+    <p>
+      Esta Política de Privacidad describe cómo <strong>LogeX S.A.</strong> ("LogeX", "nosotros")
+      recopila, usa y protege la información de los usuarios de la aplicación móvil
+      <strong>LogeX TMS</strong> (en adelante, "la aplicación"), disponible para dispositivos Android.
+    </p>
+    <p>
+      La aplicación está destinada exclusivamente a <strong>conductores y personal operativo</strong>
+      de empresas de logística y transporte que utilizan los servicios de LogeX.
+      No está disponible para el público en general.
+    </p>
+    <p><strong>Última actualización:</strong> Mayo 2026</p>
+  </section>
+
+  <section>
+    <h2><span class="icon">📍</span> Ubicación GPS</h2>
+    <p>
+      La aplicación accede a la <strong>ubicación precisa del dispositivo</strong> mientras el
+      conductor tiene un recorrido activo. Esta información se usa exclusivamente para:
+    </p>
+    <ul>
+      <li>Registrar el track GPS del recorrido en tiempo real.</li>
+      <li>Asociar la posición geográfica a eventos del viaje (inicio, fin, paradas, incidentes).</li>
+      <li>Generar reportes de ruta para la empresa de logística.</li>
+    </ul>
+    <p>
+      El rastreo se realiza mediante un <strong>servicio en primer plano</strong> (foreground service)
+      con notificación visible. El conductor es notificado en todo momento de que el GPS está activo.
+      La recopilación de ubicación se detiene automáticamente al finalizar el recorrido.
+    </p>
+    <p>
+      Los datos de ubicación <strong>no se comparten con terceros</strong> fuera de la plataforma
+      LogeX y se usan únicamente en el contexto laboral acordado con el empleador del conductor.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">📷</span> Cámara y fotografías</h2>
+    <p>La aplicación utiliza la cámara del dispositivo para:</p>
+    <ul>
+      <li>Tomar fotos de evidencia de entregas (recepción de mercadería, firma del cliente, etc.).</li>
+      <li>Escanear códigos de barras y códigos QR para identificar pedidos.</li>
+      <li>Registrar novedades o incidentes durante el recorrido.</li>
+    </ul>
+    <p>
+      Las fotografías tomadas se asocian a la entrega correspondiente y se cargan al servidor
+      de LogeX. <strong>No se accede a la galería ni a fotos preexistentes</strong> en el dispositivo.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">💬</span> Envío de SMS</h2>
+    <p>
+      La aplicación incluye un <strong>botón de pánico</strong> de uso voluntario. Al activarlo,
+      se envía un SMS con la ubicación actual del conductor a un número de emergencia configurado
+      por la empresa de logística.
+    </p>
+    <p>
+      Este permiso se utiliza <strong>únicamente ante activación manual</strong> por parte del conductor.
+      La aplicación no envía SMS de forma automática ni sin consentimiento explícito.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">👤</span> Datos personales del conductor</h2>
+    <p>Durante el uso de la aplicación se procesan los siguientes datos:</p>
+    <ul>
+      <li><span class="badge">Identidad</span> Nombre completo y número de cédula de identidad.</li>
+      <li><span class="badge">Cuenta</span> Correo electrónico utilizado para el inicio de sesión.</li>
+      <li><span class="badge">Actividad</span> Registros de eventos, novedades y confirmaciones de entrega.</li>
+      <li><span class="badge">Dispositivo</span> Fabricante y modelo del dispositivo (para diagnóstico de problemas de tracking).</li>
+    </ul>
+    <p>
+      Estos datos son necesarios para el correcto funcionamiento del sistema de gestión de
+      transporte y son accesibles únicamente por la empresa de logística empleadora y por LogeX
+      en su rol de proveedor del servicio.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🔐</span> Autenticación</h2>
+    <p>
+      El acceso a la aplicación se realiza mediante <strong>Firebase Authentication</strong>
+      (Google). No almacenamos contraseñas. Las credenciales de acceso son gestionadas por
+      Google de acuerdo con su propia política de privacidad.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🗄️</span> Almacenamiento y retención de datos</h2>
+    <p>
+      Los datos operativos (tracks GPS, eventos, fotos) se almacenan temporalmente en el
+      dispositivo y se sincronizan con los servidores de LogeX cuando hay conexión a internet.
+      Una vez sincronizados, los datos locales son eliminados o marcados como procesados.
+    </p>
+    <p>
+      Los datos en servidor se retienen durante el período contractual acordado con la empresa
+      de logística cliente, y se eliminan a solicitud o al término de la relación comercial.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">🔒</span> Seguridad</h2>
+    <p>
+      La comunicación entre la aplicación y los servidores de LogeX se realiza mediante
+      <strong>HTTPS</strong>. Los datos sensibles no se almacenan en texto plano en el dispositivo.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">👶</span> Menores de edad</h2>
+    <p>
+      LogeX TMS es una aplicación de uso profesional. No está dirigida a menores de 18 años
+      y no recopilamos conscientemente información de menores.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">✏️</span> Derechos del usuario</h2>
+    <p>El conductor tiene derecho a:</p>
+    <ul>
+      <li>Solicitar acceso a sus datos personales almacenados.</li>
+      <li>Solicitar la corrección de datos inexactos.</li>
+      <li>Solicitar la eliminación de sus datos al finalizar la relación laboral.</li>
+    </ul>
+    <p>
+      Para ejercer estos derechos, contactar a:
+      <a href="mailto:soporte@logex.com.ec">soporte@logex.com.ec</a>
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="icon">📬</span> Contacto</h2>
+    <p><strong>LogeX S.A.</strong></p>
+    <p>Ecuador</p>
+    <p>Email: <a href="mailto:soporte@logex.com.ec">soporte@logex.com.ec</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 LogeX S.A. &mdash; Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
